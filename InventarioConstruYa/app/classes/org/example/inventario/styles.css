@@ -1,0 +1,123 @@
+.root {
+    -fx-background-color: #ffffff;
+    -fx-font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.header-section {
+    -fx-background-color: #dc143c;
+    -fx-padding: 10;
+}
+
+.view-title {
+    -fx-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.back-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+    -fx-border-radius: 3;
+}
+
+.back-button:hover {
+    -fx-background-color: #b01030;
+}
+
+.content-area {
+    -fx-background-color: white;
+}
+
+.section-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #dc143c;
+}
+
+.table-view {
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header {
+    -fx-background-color: #dc143c;
+    -fx-text-fill: white;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.action-button {
+    -fx-background-color: #dc143c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 15;
+}
+
+.action-button:hover {
+    -fx-background-color: #b01030;
+}
+
+.finish-button {
+    -fx-background-color: #dc143c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+}
+
+.finish-button:hover {
+    -fx-background-color: #b01030;
+}
+
+.summary-section {
+    -fx-background-color: #fff5f5;
+    -fx-padding: 10;
+    -fx-border-color: #dc143c;
+    -fx-border-radius: 5;
+}
+
+.total-amount {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #dc143c;
+}
+
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #ced4da;
+    -fx-border-radius: 3;
+    -fx-padding: 5 8;
+}
+
+.text-field:focused {
+    -fx-border-color: #dc143c;
+}
+
+.search-field {
+    -fx-background-color: white;
+    -fx-border-color: #ced4da;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-padding: 8 15;
+    -fx-prompt-text-fill: #6c757d;
+}
+
+.search-field:focused {
+    -fx-border-color: #dc143c;
+    -fx-background-color: white;
+}
+
+.cancel-button {
+    -fx-background-color: #6c757d;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 15;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+}
+
+.cancel-button:hover {
+    -fx-background-color: #5a6268;
+}

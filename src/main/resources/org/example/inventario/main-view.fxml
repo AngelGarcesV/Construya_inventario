@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.image.Image?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="org.example.inventario.controller.MainController"
+            stylesheets="@styles.css">
+    <top>
+        <VBox spacing="10" styleClass="header-section">
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                    <image>
+                        <javafx.scene.image.Image url="@construyaLogo.png"/>
+                    </image>
+                </ImageView>
+                <Text styleClass="view-title" text="Inventario"/>
+            </HBox>
+            <ToolBar styleClass="main-toolbar">
+                <Button text="Importar Excel" onAction="#onImportExcel" fx:id="importBtn" styleClass="action-button"/>
+                <Button text="Nuevo Producto" onAction="#onNewProduct" styleClass="action-button"/>
+                <Button text="Editar Producto" onAction="#onEditProduct" styleClass="action-button"/>
+                <Button text="Eliminar Producto" onAction="#onDeleteProduct" styleClass="action-button"/>
+                <Separator />
+                <Button text="Nueva Venta" onAction="#onCreateSale" styleClass="finish-button"/>
+                <Button text="Ver Ventas" onAction="#onViewSales" styleClass="action-button"/>
+                <Separator />
+                <Button text="Reportes" onAction="#onShowReports" styleClass="action-button"/>
+            </ToolBar>
+        </VBox>
+    </top>
+    <center>
+    <VBox fx:id="contentArea" spacing="10" styleClass="content-area">
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+            <VBox spacing="5">
+                <Label text="Lista de Productos" styleClass="section-title"/>
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Label text="Buscar por ID:"/>
+                    <TextField fx:id="searchIdField" promptText="ID del producto"/>
+                    <Label text="Buscar por nombre:"/>
+                    <TextField fx:id="searchNameField" promptText="Nombre del producto"/>
+                </HBox>
+            </VBox>
+            <TableView fx:id="productTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colId" text="ID" prefWidth="60" minWidth="60" maxWidth="80"/>
+                    <TableColumn fx:id="colName" text="Nombre" prefWidth="300"/>
+                    <TableColumn fx:id="colQty" text="Cantidad" prefWidth="100" minWidth="80" maxWidth="120"/>
+                    <TableColumn fx:id="colPrice" text="Precio" prefWidth="100" minWidth="80" maxWidth="120"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>

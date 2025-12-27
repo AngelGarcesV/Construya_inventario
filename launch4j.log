@@ -1,0 +1,66 @@
+
+
+Version:	3.50
+CmdLine:	D:\TUNG\papa\Inventario\InventarioConstruYa.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	D:\TUNG\papa\Inventario\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.021.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Users\angel\.jdks\corretto-21.0.7
+Substitute:	PATH = C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\nodejs\;C:\Users\angel\AppData\Local\Programs\Python\Launcher\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\angel\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\IntelliJ IDEA 2025.1.3\bin;C:\Users\angel\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\angel\AppData\Roaming\npm;C:\Users\angel\AppData\Local\Programs\MiKTeX\miktex\bin\x64\;C:\Users\angel\.jdks\corretto-21.0.7\bin;C:\Users\angel\.jdks\corretto-21.0.7\bin
+JRE paths:	C:\Users\angel\.jdks\corretto-21.0.7;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\nodejs\;C:\Users\angel\AppData\Local\Programs\Python\Launcher\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\angel\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\IntelliJ IDEA 2025.1.3\bin;C:\Users\angel\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\angel\AppData\Roaming\npm;C:\Users\angel\AppData\Local\Programs\MiKTeX\miktex\bin\x64\;C:\Users\angel\.jdks\corretto-21.0.7\bin;C:\Users\angel\.jdks\corretto-21.0.7\bin
+Check launcher:	C:\Users\angel\.jdks\corretto-21.0.7\bin\javaw.exe (OK)
+Version string: 1.021.000_007 / 64-Bit (OK)
+Heap -Xms:	Requested 128 MB / 0%, Available: 2381 MB, Heap size: 128 MB
+Heap -Xmx:	Requested 512 MB / 0%, Available: 2381 MB, Heap size: 512 MB
+Launcher:	C:\Users\angel\.jdks\corretto-21.0.7\bin\javaw.exe
+Launcher args:	-Xms128m -Xmx512m -jar "D:\TUNG\papa\Inventario\InventarioConstruYa.exe"
+Args length:	72/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	D:\TUNG\papa\Inventario\InventarioConstruYa.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	D:\TUNG\papa\Inventario\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.021.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Users\angel\.jdks\corretto-21.0.7
+Substitute:	PATH = C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\nodejs\;C:\Users\angel\AppData\Local\Programs\Python\Launcher\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\angel\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\IntelliJ IDEA 2025.1.3\bin;C:\Users\angel\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\angel\AppData\Roaming\npm;C:\Users\angel\AppData\Local\Programs\MiKTeX\miktex\bin\x64\;C:\Users\angel\.jdks\corretto-21.0.7\bin;C:\Users\angel\.jdks\corretto-21.0.7\bin
+JRE paths:	C:\Users\angel\.jdks\corretto-21.0.7;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\nodejs\;C:\Users\angel\AppData\Local\Programs\Python\Launcher\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\angel\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\IntelliJ IDEA 2025.1.3\bin;C:\Users\angel\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\angel\AppData\Roaming\npm;C:\Users\angel\AppData\Local\Programs\MiKTeX\miktex\bin\x64\;C:\Users\angel\.jdks\corretto-21.0.7\bin;C:\Users\angel\.jdks\corretto-21.0.7\bin
+Check launcher:	C:\Users\angel\.jdks\corretto-21.0.7\bin\javaw.exe (OK)
+Version string: 1.021.000_007 / 64-Bit (OK)
+Heap -Xms:	Requested 128 MB / 0%, Available: 2323 MB, Heap size: 128 MB
+Heap -Xmx:	Requested 512 MB / 0%, Available: 2323 MB, Heap size: 512 MB
+Launcher:	C:\Users\angel\.jdks\corretto-21.0.7\bin\javaw.exe
+Launcher args:	-Xms128m -Xmx512m -jar "D:\TUNG\papa\Inventario\InventarioConstruYa.exe"
+Args length:	72/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	D:\TUNG\papa\Inventario\InventarioConstruYa.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	D:\TUNG\papa\Inventario\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.021.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Users\angel\.jdks\corretto-21.0.7
+Substitute:	PATH = C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\nodejs\;C:\Users\angel\AppData\Local\Programs\Python\Launcher\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\angel\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\IntelliJ IDEA 2025.1.3\bin;C:\Users\angel\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\angel\AppData\Roaming\npm;C:\Users\angel\AppData\Local\Programs\MiKTeX\miktex\bin\x64\;C:\Users\angel\.jdks\corretto-21.0.7\bin;C:\Users\angel\.jdks\corretto-21.0.7\bin
+JRE paths:	C:\Users\angel\.jdks\corretto-21.0.7;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\nodejs\;C:\Users\angel\AppData\Local\Programs\Python\Launcher\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\angel\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\IntelliJ IDEA 2025.1.3\bin;C:\Users\angel\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\angel\AppData\Roaming\npm;C:\Users\angel\AppData\Local\Programs\MiKTeX\miktex\bin\x64\;C:\Users\angel\.jdks\corretto-21.0.7\bin;C:\Users\angel\.jdks\corretto-21.0.7\bin
+Check launcher:	C:\Users\angel\.jdks\corretto-21.0.7\bin\javaw.exe (OK)
+Version string: 1.021.000_007 / 64-Bit (OK)
+Heap -Xms:	Requested 128 MB / 0%, Available: 2339 MB, Heap size: 128 MB
+Heap -Xmx:	Requested 512 MB / 0%, Available: 2339 MB, Heap size: 512 MB
+Launcher:	C:\Users\angel\.jdks\corretto-21.0.7\bin\javaw.exe
+Launcher args:	-Xms128m -Xmx512m -jar "D:\TUNG\papa\Inventario\InventarioConstruYa.exe"
+Args length:	72/32768 chars
+Exit code:	0

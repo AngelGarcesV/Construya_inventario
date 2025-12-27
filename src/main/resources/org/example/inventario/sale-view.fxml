@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="org.example.inventario.controller.SaleController"
+            stylesheets="@styles.css">
+    <top>
+        <VBox spacing="10" styleClass="header-section">
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Button text="← Volver" onAction="#onBack" styleClass="back-button"/>
+                <Text styleClass="view-title" text="Nueva Venta"/>
+            </HBox>
+        </VBox>
+    </top>
+    
+    <center>
+        <SplitPane dividerPositions="0.6" styleClass="content-area">
+            <VBox spacing="10">
+                <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+                <Label text="Productos Disponibles" styleClass="section-title"/>
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Label text="Buscar por ID:"/>
+                    <TextField fx:id="searchProductIdField" promptText="ID del producto"/>
+                    <Label text="Buscar por nombre:"/>
+                    <TextField fx:id="searchProductNameField" promptText="Nombre del producto"/>
+                </HBox>
+                <TableView fx:id="productsTable" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="colId" text="ID" prefWidth="60" minWidth="60" maxWidth="80"/>
+                        <TableColumn fx:id="colName" text="Nombre" prefWidth="250"/>
+                        <TableColumn fx:id="colStock" text="Stock" prefWidth="80" minWidth="70" maxWidth="100"/>
+                        <TableColumn fx:id="colPrice" text="Precio" prefWidth="100" minWidth="80" maxWidth="120"/>
+                    </columns>
+                </TableView>
+                <HBox spacing="10" alignment="CENTER">
+                    <TextField fx:id="qtyField" promptText="Cantidad" prefWidth="100"/>
+                    <TextField fx:id="unitPriceField" promptText="Precio Unitario" prefWidth="120"/>
+                    <Button text="Agregar a Venta" onAction="#onAddToSale" styleClass="action-button"/>
+                </HBox>
+            </VBox>
+            
+            <VBox spacing="10">
+                <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+                <Label text="Productos en la Venta" styleClass="section-title"/>
+                <TableView fx:id="saleItemsTable" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="colItemName" text="Producto" prefWidth="200"/>
+                        <TableColumn fx:id="colItemQty" text="Cantidad" prefWidth="80" minWidth="70" maxWidth="100"/>
+                        <TableColumn fx:id="colItemPrice" text="Precio Unit." prefWidth="100" minWidth="80" maxWidth="120"/>
+                        <TableColumn fx:id="colItemTotal" text="Total" prefWidth="100" minWidth="80" maxWidth="120"/>
+                    </columns>
+                </TableView>
+                <VBox spacing="5" styleClass="summary-section">
+                    <HBox spacing="10" alignment="CENTER_RIGHT">
+                        <Label text="Total Venta: $"/>
+                        <Label fx:id="totalLabel" styleClass="total-amount"/>
+                    </HBox>
+                    <Button text="Finalizar Venta" onAction="#onFinishSale" 
+                            styleClass="finish-button" maxWidth="Infinity"/>
+                </VBox>
+            </VBox>
+        </SplitPane>
+    </center>
+</BorderPane>

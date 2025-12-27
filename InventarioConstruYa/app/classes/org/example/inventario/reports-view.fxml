@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="org.example.inventario.controller.ReportsController"
+            stylesheets="@styles.css">
+    <top>
+        <VBox spacing="10" styleClass="header-section">
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+            <ToolBar styleClass="main-toolbar">
+                <Button text="Volver" onAction="#onBack" styleClass="action-button"/>
+            </ToolBar>
+        </VBox>
+    </top>
+    <center>
+        <VBox spacing="20" styleClass="content-area">
+            <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+            
+            <Label text="Generador de Reportes en Excel" styleClass="view-title"/>
+            
+            <!-- Reporte de productos más vendidos -->
+            <VBox spacing="10" styleClass="report-section">
+                <Label text="Productos Más Vendidos" styleClass="section-title"/>
+                <GridPane hgap="10" vgap="10">
+                    <Label text="Fecha Inicial:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                    <DatePicker fx:id="startDatePicker" GridPane.columnIndex="1" GridPane.rowIndex="0" promptText="Opcional"/>
+                    
+                    <Label text="Fecha Final:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                    <DatePicker fx:id="endDatePicker" GridPane.columnIndex="1" GridPane.rowIndex="1" promptText="Opcional"/>
+                    
+                    <Label text="ID Producto:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                    <TextField fx:id="productIdField" GridPane.columnIndex="1" GridPane.rowIndex="2" promptText="Opcional"/>
+                    
+                    <Label text="Nombre:" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+                    <TextField fx:id="productNameField" GridPane.columnIndex="1" GridPane.rowIndex="3" promptText="Opcional"/>
+                </GridPane>
+                <Button text="Generar Reporte de Productos Más Vendidos" onAction="#onGenerateSalesReport" styleClass="action-button"/>
+            </VBox>
+            
+            <Label fx:id="statusLabel" text="" style="-fx-text-fill: green; -fx-font-weight: bold;"/>
+        </VBox>
+    </center>
+</BorderPane>

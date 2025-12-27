@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="org.example.inventario.controller.SalesHistoryController"
+            stylesheets="@styles.css">
+    <top>
+        <VBox spacing="10" styleClass="header-section">
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+            <ToolBar styleClass="main-toolbar">
+                <Button text="Volver" onAction="#onBack" styleClass="action-button"/>
+            </ToolBar>
+        </VBox>
+    </top>
+    <center>
+        <VBox spacing="10" styleClass="content-area">
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+            <Label text="Historial de Ventas" styleClass="section-title"/>
+            <TableView fx:id="salesTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colSaleId" text="ID Venta" prefWidth="80" minWidth="60" maxWidth="100"/>
+                    <TableColumn fx:id="colSaleDate" text="Fecha" prefWidth="200"/>
+                    <TableColumn fx:id="colSaleTotal" text="Total" prefWidth="100" minWidth="80" maxWidth="120"/>
+                </columns>
+            </TableView>
+            <Separator/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Detalle de la Venta Seleccionada" styleClass="section-title"/>
+                <Button text="Generar Factura" onAction="#onGenerateInvoice" styleClass="action-button"/>
+            </HBox>
+            <TableView fx:id="detailsTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colDetailProduct" text="Producto" prefWidth="250"/>
+                    <TableColumn fx:id="colDetailQty" text="Cantidad" prefWidth="80" minWidth="70" maxWidth="100"/>
+                    <TableColumn fx:id="colDetailPrice" text="Precio Unit." prefWidth="100" minWidth="80" maxWidth="120"/>
+                    <TableColumn fx:id="colDetailTotal" text="Subtotal" prefWidth="100" minWidth="80" maxWidth="120"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>
